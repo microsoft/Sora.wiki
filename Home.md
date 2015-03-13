@@ -1,7 +1,7 @@
 Welcome to the Sora wiki!
 
-[Install Sora Drivers]
+[[Install Sora Drivers]]
 
-[Build Sora sample drivers (obsoleted)|Build Sora sample drivers]
+[[Build Sora sample drivers (obsoleted)|Build Sora sample drivers]]
 
-[Build Sora sample user mode applications]
+[[Build Sora sample user mode applications]]
