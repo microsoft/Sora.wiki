@@ -1,4 +1,4 @@
-The setup package creates 4 shortcuts in {"[Start\Programs\Microsoft Research Asia\Software Radio Academic Kit 2.0]"}:
+The setup package creates 4 shortcuts in [Start\Programs\Microsoft Research Asia\Software Radio Academic Kit 2.0]:
 * **x86 Checked Build**: points to the command line window for winxp_x86 checked build.
 * **x86 Free Build**: points to the command line window for winxp_x86 free build.
 * **x64 Checked Build**: points to the command line window for win7_amd64 checked build.
