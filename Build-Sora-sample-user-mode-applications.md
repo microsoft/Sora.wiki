@@ -12,7 +12,7 @@ When the environment variable WINDDK_ROOT is specified, open the command line wi
 
 Please note that the x86 build environment should be used to build sample user mode applications, which works with either x86 or x64 drivers. Before you start building the driver, run
 
-    %sora_root%\src\set_dirs_x86.cmd
+    %SORA_ROOT%\build\x86\setenv.bat
 
 to ensure the dirs files point to the correct folder.
 
