@@ -12,11 +12,11 @@ When the environment variable WINDDK_ROOT is specified, open the command line wi
 
 The sample Miniport driver can be built as either 64-bit NDIS6 driver or 32-bit NDIS5 driver. NDIS5 is for Windows XP 32 bit edition, while NDIS6 is for Windows 7/8 64 bit edition. Before you start building the driver, run
 
-    %sora_root%\src\set_dirs_x86.cmd
+    %sora_root%\kernel\set_dirs_x86.cmd
 
 or
 
-    %sora_root%\src\set_dirs_x64.cmd
+    %sora_root%\kernel\set_dirs_x64.cmd
 
 to ensure the dirs files point to the correct folder.
 
